@@ -33,6 +33,6 @@ app.all(/.*/, (req, res) => {
 
 // SERVER
 
-app.listen(process.env.MONGODB_URI, () => {
+app.listen(process.env.PORT, () => {
   console.log("Server started 🚀");
 });
